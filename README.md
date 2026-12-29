@@ -4,7 +4,7 @@ Two Jupyter notebooks that accompany the *Knowledge Graphs & GraphRAG* lecture. 
 
 | | Part 1 | Part 2 |
 |---|---|---|
-| Notebook | [part1_knowledge_graphs.ipynb](part1_knowledge_graphs.ipynb) | [part2_graphrag.ipynb](part2_graphrag.ipynb) |
+| Notebook | [IK-Kuldeep-part1_knowledge_graphs.ipynb](IK-Kuldeep-part1_knowledge_graphs.ipynb) | [IK-Kuldeep-part2_graphrag.ipynb](IK-Kuldeep-part2_graphrag.ipynb) |
 | Title | Knowledge Graphs with Neo4j and Cypher | From Vector Search to GraphRAG |
 | You build | The Apollo graph from the slides, by hand | A vector index, a knowledge graph, a hybrid retriever and an agent |
 | Needs | A Neo4j database | A Neo4j database and an OpenRouter API key |
@@ -35,11 +35,11 @@ An assignment that follows Part 2, with its worked solution, is in [assignment/]
 
 | File | What it is |
 |---|---|
-| `part1_knowledge_graphs.ipynb` | Demo for Part 1 of the lecture. Saved with its outputs. |
-| `part2_graphrag.ipynb` | Demo for Part 2 of the lecture. Saved with its outputs. |
+| `IK-Kuldeep-part1_knowledge_graphs.ipynb` | Demo for Part 1 of the lecture. Saved with its outputs. |
+| `IK-Kuldeep-part2_graphrag.ipynb` | Demo for Part 2 of the lecture. Saved with its outputs. |
 | `data/tern_program.txt`, `data/halcyon_program.txt` | The two sample documents used in Part 2. The notebook writes these files itself, so they are here only for reference. |
-| `assignment/graphrag_assignment.ipynb` | The assignment that learners receive: a business case with `TODO` cells and self-checks. |
-| `assignment/graphrag_assignment_solution.ipynb` | The worked solution, with model answers and grading notes. Keep it from learners until they have submitted. |
+| `assignment/IK-Kuldeep-graphrag_assignment.ipynb` | The assignment that learners receive: a business case with `TODO` cells and self-checks. |
+| `assignment/IK-Kuldeep-graphrag_assignment_solution.ipynb` | The worked solution, with model answers and grading notes. Keep it from learners until they have submitted. |
 | `assignment/data/` | The three documents of the case. The assignment notebooks write these files themselves, so they are here only for reference. |
 | `Knowledge Graphs & GraphRAG.pptx` | The lecture deck. |
 | `.env` | Your credentials. **You create this file; it is not shared.** See below. |
@@ -200,7 +200,7 @@ Each task ends with a short written question, and 35 of the 100 points are for t
 
 **For the instructor**
 
-- Hand out `graphrag_assignment.ipynb` only.
+- Hand out `IK-Kuldeep-graphrag_assignment.ipynb` only.
 - The setup is the same as for Part 2, and the assignment uses the same database. It empties the database when it starts, as the demos do, and the demos can clear what the assignment leaves behind.
 - A working submission scores 1 of 4 for vector search, 2 of 4 for the graph and 4 of 4 for the hybrid on the case's four test questions. The saved solution shows these scores.
 - A full run of the solution takes about 5 minutes and costs a few cents of model usage.
